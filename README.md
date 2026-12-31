@@ -52,14 +52,19 @@ For a fast smoke test before a full run, set `QUICK_RUN = True` in the configura
 
 ## Results
 
-Not run yet. This section will be filled from the first full run, using the numbers the notebook itself saves to `results.json`. No numbers are claimed before they exist.
+First full run: 31 December 2026, Google Colab free T4 GPU, training took about 14 minutes. Split: 7,010 train, 1,502 validation, 1,503 test images. Full numbers in `outputs/results.json`.
 
 | Metric | Value |
 |---|---|
-| Baseline macro F1 (answers all test cases) | to be filled |
-| System macro F1 (answered cases only) | to be filled |
-| Referral rate | to be filled |
-| Confident mistakes caught by the gate | to be filled |
+| Baseline macro F1 (answers all test cases) | 0.592 |
+| Baseline accuracy | 0.607 |
+| System macro F1 (answered cases only) | 0.886 |
+| System accuracy (answered cases only) | 0.943 |
+| Referral rate | 81.4% |
+| Confident mistakes of the plain model (test) | 79 of 1,503 |
+| Confident mistakes caught by the gate | 79.7% (63 of 79) |
+
+Read the referral rate honestly: the gate was tuned on validation to catch 80% of the plain model's confident mistakes, and the price of that catch rate is that the system answers only about one photo in five and refers the rest. The answered cases are far more accurate, and 16 confident mistakes still got answered. Whether that trade is right is a product decision, not a math fact; a lower catch target would answer more and miss more.
 
 ## Limitations, stated plainly
 

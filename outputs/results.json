@@ -1,0 +1,10 @@
+{
+  "dataset": "HAM10000",
+  "config": {"img_size": 224, "batch_size": 64, "head_epochs": 2, "finetune_epochs": 8, "lr_head": 0.001, "lr_finetune": 0.0001, "dropout_p": 0.3, "mc_passes": 30, "confident_prob": 0.9, "target_catch": 0.8, "quick_run": false},
+  "threshold": 0.15251568257808684,
+  "validation": {"caught_fraction": 0.8064516129032258, "referral_rate": 0.7996005326231691},
+  "baseline_plain_model": {"accuracy": 0.6067864271457086, "macro_f1": 0.5916342780662723, "macro_recall": 0.7520589924252014},
+  "system_with_gate": {"accuracy_answered": 0.942652329749104, "macro_f1_answered": 0.8860698339913264, "macro_recall_answered": 0.8764378653139914, "referral_rate": 0.8143712574850299, "confident_mistakes_total": 79, "confident_mistakes_caught_fraction": 0.7974683544303798, "confident_mistakes_remaining_answered": 16},
+  "test_set_size": 1503,
+  "run": "Google Colab free T4 GPU, 2026-12-31, training 824.6s, notebook https://colab.research.google.com/drive/1Tu-2y88lUdky0cDh9uSvZwnFBaxIYhVh"
+}
